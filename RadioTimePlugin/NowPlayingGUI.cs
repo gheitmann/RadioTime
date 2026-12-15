@@ -86,7 +86,7 @@ namespace RadioTimePlugin
     {
       if(!g_Player.Playing)
         return;
-      BassAudioEngine engine = sender as BassAudioEngine;
+      MediaPortal.MusicPlayer.BASS.BassAudioEngine engine = sender as MediaPortal.MusicPlayer.BASS.BassAudioEngine;
       MusicTag tag = engine.GetStreamTags();
       var dlg1 = (GUIDialogNotify)GUIWindowManager.GetWindow((int)Window.WINDOW_DIALOG_NOTIFY);
       if (dlg1 == null) return;

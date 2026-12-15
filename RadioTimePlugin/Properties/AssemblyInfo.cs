@@ -35,7 +35,7 @@ using MediaPortal.Common.Utils;
 [assembly: AssemblyVersion("0.7.0.0")]
 [assembly: AssemblyFileVersion("0.7.0.0")]
 
-[assembly: CompatibleVersion("1.1.7.0")]
+[assembly: CompatibleVersion("1.39.0.0", "1.1.7.0")]
 [assembly: UsesSubsystem("MP.SkinEngine")]
 [assembly: UsesSubsystem("MP.Players.Video")]
 [assembly: UsesSubsystem("MP.Players.Music")]
