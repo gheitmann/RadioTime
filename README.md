@@ -12,11 +12,12 @@ HEAD `ea5fb0a` "Stable release").
 
 | Item | Value |
 |---|---|
-| Version | **0.7.0.999** (upstream 0.7.0.0) |
-| Package | `dist/RadioTime-0.7.0.999-MP139.mpe1` - 9 payload files, 108.8 KB |
+| Version | **0.7.1.999** (plugin binary 0.7.0.0) |
+| Package | `dist/RadioTime-0.7.1.999-MP139.mpe1` - 165 payload files, 4.9 MB |
 | Files | `%Plugins%\Windows\RadioTimePlugin.dll` (64,512 B), `RadioTimeOpmlApi.dll` (229,376 B, both AnyCPU) |
 | Languages | `%Language%\RadioTime\{en-US,de,fr,da,nl,ru}.xml` |
 | Settings | `%Settings%\extension_settings.xml` (template) |
+| Skins | Per-skin RadioTime.xml, RadioTimeMiniGuide.xml, radiotimenowplaying.xml and RadioTimePresets.xml plus media for all 26 selectable 1.39 skins; skin-local files on 24 skins are protected with NeverOverwrite |
 
 ## Port changes
 
