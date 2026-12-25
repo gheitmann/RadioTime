@@ -12,12 +12,12 @@ HEAD `ea5fb0a` "Stable release").
 
 | Item | Value |
 |---|---|
-| Version | **0.7.1.999** (plugin binary 0.7.0.0) |
-| Package | `dist/RadioTime-0.7.1.999-MP139.mpe1` - 165 payload files, 4.9 MB |
+| Version | **0.7.2.0** (plugin binary 0.7.0.0) |
+| Package | `dist/RadioTime-0.7.2.0-MP139.mpe1` - 9 payload files |
 | Files | `%Plugins%\Windows\RadioTimePlugin.dll` (64,512 B), `RadioTimeOpmlApi.dll` (229,376 B, both AnyCPU) |
 | Languages | `%Language%\RadioTime\{en-US,de,fr,da,nl,ru}.xml` |
 | Settings | `%Settings%\extension_settings.xml` (template) |
-| Skins | Per-skin RadioTime.xml, RadioTimeMiniGuide.xml, radiotimenowplaying.xml and RadioTimePresets.xml plus media for all 26 selectable 1.39 skins; skin-local files on 24 skins are protected with NeverOverwrite |
+| Skins | None in the package: the maintained MediaPortal 1.39 skins carry the RadioTime layouts and media |
 
 ## Port changes
 
@@ -28,6 +28,9 @@ HEAD `ea5fb0a` "Stable release").
 - `NowPlayingGUI.cs`: `BassAudioEngine` -> `MediaPortal.MusicPlayer.BASS.BassAudioEngine`.
 - `AssemblyInfo.cs`: `CompatibleVersion("1.39.0.0", "1.1.7.0")` (with the old
   single-argument attribute 1.39 rejects the plugin as incompatible).
+- Package 0.7.2.0 ships only the plugin payload: the bundled `Skins/` tree
+  (26 per-skin RadioTime layouts and media, 156 files) and its generator were
+  removed; the maintained skins own the layouts.
 - Installer package re-built from `setup/RadioTime.xmp2`: version 0.7.0.999,
   obsolete `Skin`/`GenericSkin` groups (`%Skin%\DefaultWide`, `%Skin%\[DEFAULT]`)
   and PDB items dropped, MediaPortal dependency 1.4.0.0 - 1.999 (warning only).
@@ -46,3 +49,8 @@ old RadioTime OPML API from 2011; whether tunein.com still answers that legacy
 endpoint was not checked).
 
 Origin and licence: see `NOTICE.md`.
+
+## Skins
+
+The package ships only the plugin payload and no `%Skin%` files. The maintained
+MediaPortal 1.39 skins carry this plugin's layouts and media.
