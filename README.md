@@ -58,11 +58,11 @@ MediaPortal 1.39 skins carry this plugin's layouts and media.
 <!-- final-verification-screenshots -->
 ## Screenshots
 
-Curated screenshots from the MediaPortal 1.39 end-to-end verification (RadioTime, x64, seeded test data):
+Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification (RadioTime, x64, 1920x1080, seeded test data):
 
 | Skin | View | Screenshot |
 | --- | --- | --- |
-| Apollo | Main window | ![RadioTime – Apollo – Main window](docs/screenshots/x64-Apollo-main-01.png) |
-| Apollo | Interaction state | ![RadioTime – Apollo – Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
-| Ares | Main window | ![RadioTime – Ares – Main window](docs/screenshots/x64-Ares-main-01.png) |
-| Ares | Interaction state | ![RadioTime – Ares – Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
+| Apollo | Interaction state | ![RadioTime - Apollo - Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
+| Apollo | Main window | ![RadioTime - Apollo - Main window](docs/screenshots/x64-Apollo-main-01.png) |
+| Ares | Interaction state | ![RadioTime - Ares - Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
+| Ares | Main window | ![RadioTime - Ares - Main window](docs/screenshots/x64-Ares-main-01.png) |
